@@ -13,12 +13,12 @@ function atualizarTela(texto) {
 
 btnMais.addEventListener('click', function () {
   contador++;
-  atualizarTela('Você aumentou contagem.');
+  atualizarTela('Você aumentou a contagem.');
 });
 
 btnMenos.addEventListener('click', function () {
   contador--;
-  atualizarTela('Você diminuiu contagem.');
+  atualizarTela('Você diminuiu a contagem.');
 });
 
 btnReset.addEventListener('click', function () {
